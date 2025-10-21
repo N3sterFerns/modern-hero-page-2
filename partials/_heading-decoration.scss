@@ -1,0 +1,19 @@
+
+
+@mixin heading($margin-bt: 2rem, $size: 2.2rem){
+    font-family: heading-font;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 1.2;
+    font-size: $size;
+    margin-bottom: $margin-bt;
+}
+
+@mixin sub-heading($margin-bt: 2rem, $size: 1.3rem){
+    font-size: $size;
+    font-family: subheading-font;
+    font-weight: 100;
+    opacity: 0.6;
+    line-height: 1.6;
+    margin-bottom: $margin-bt;
+}
